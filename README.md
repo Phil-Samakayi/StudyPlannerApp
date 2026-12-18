@@ -1,4 +1,8 @@
 # StudyPlannerApp
+==================================================================================================================================
+StudyPlannerApp is a subsidiary of UniLink (a learning management system aimed at bridging the gap between Accomodated students and Non-Accomodated Students at the University of Zambia) by BLessing Yabe and used as a capstone project by Blessing Yabe and Phil Samakayi for CSC4004. 
+Link to UniLink Repo:https://github.com/md1134/UniLink.git
+===================================================================================================================================
 
 A web-based study planner for University of Zambia students that matches students for GroupStudy sessions based on complementary strengths and weaknesses.
 
